@@ -5,27 +5,27 @@ import './Projects.css';
 
 const featuredProjects = [
   {
-    title: "AI Sentiment Analyzer",
-    description: "A production-ready, full-stack machine learning app featuring real-time Sentiment Analysis, Emotion Detection, and Named Entity Recognition. Built with 3 Hugging Face Transformer models, a FastAPI backend, and a React glassmorphism UI. Containerized with Docker and deployed live.",
-    tags: ["React", "FastAPI", "Hugging Face", "SQLite", "Docker", "Vercel"],
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop",
-    liveLink: "https://ai-sentiment-analyzer-tau.vercel.app/",
-    githubLink: "https://github.com/flamekaizerr/ai-sentiment-analyzer"
-  },
-  {
     title: "AI Resume Analyzer",
-    description: "A full-stack resume screening platform that compares resumes against job descriptions, detects skill gaps, scores fit across multiple dimensions, and delivers concise recruiter-style improvement suggestions.",
-    tags: ["React", "FastAPI", "Hugging Face", "Transformers", "SQLite", "Vercel"],
+    description: "A full-stack resume screening platform powered by a LangGraph stateful agent and RAG Q&A. Compares resumes against job descriptions, detects skill gaps, scores fit across multiple dimensions, and delivers actionable recruiter-style feedback.",
+    tags: ["React", "FastAPI", "LangGraph", "RAG", "Hugging Face", "SQLite", "Vercel"],
     image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=1000&auto=format&fit=crop",
     liveLink: "https://ai-resume-analyzer-three-eosin.vercel.app",
     githubLink: "https://github.com/flamekaizerr/ai-resume-analyzer"
   },
   {
+    title: "AI Sentiment Analyzer",
+    description: "A production full-stack NLP app featuring real-time Sentiment Analysis, Emotion Detection, and Named Entity Recognition powered by 3 Hugging Face Transformer models, a FastAPI backend, and a React frontend. Containerized with Docker and deployed live.",
+    tags: ["React", "FastAPI", "Hugging Face", "Transformers", "SQLite", "Docker", "Vercel"],
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop",
+    liveLink: "https://ai-sentiment-analyzer-tau.vercel.app/",
+    githubLink: "https://github.com/flamekaizerr/ai-sentiment-analyzer"
+  },
+  {
     title: "AI Meeting Audio Summarizer",
-    description: "Upload meeting audio, generate accurate transcripts using Groq Whisper, summarize discussions, and extract actionable items with OpenRouter Gemma in a polished, responsive dashboard.",
-    tags: ["React", "FastAPI", "Supabase", "Groq Whisper", "OpenRouter", "Docker"],
+    description: "Upload meeting audio to generate fast, accurate transcripts with Groq Whisper, summarize discussions, and extract action items using Groq LLM on an Azure-hosted FastAPI + SQLite backend with a responsive React dashboard.",
+    tags: ["React", "FastAPI", "Groq Whisper", "Groq LLM", "SQLite", "Azure", "Vercel"],
     image: "https://images.unsplash.com/photo-1555597673-b21d5c935865?q=80&w=1000&auto=format&fit=crop",
-    liveLink: "https://frontend-flax-three-43.vercel.app",
+    liveLink: "https://ai-meeting-summarizer-blush.vercel.app",
     githubLink: "https://github.com/flamekaizerr/ai-meeting-summarizer"
   },
   {
