@@ -1,32 +1,32 @@
 .navbar {
-  position: sticky;
-  top: 1rem;
+  position: relative;
   z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2rem;
+  padding: 0.7rem 1.5rem;
   border-radius: 50px;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .nav-brand {
   font-family: 'Outfit', sans-serif;
   font-weight: 800;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   letter-spacing: -0.5px;
 }
 
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 1.75rem;
 }
 
 .nav-links a {
   color: var(--text-secondary);
   text-decoration: none;
   font-weight: 500;
+  font-size: 0.95rem;
   transition: color 0.2s ease;
 }
 
@@ -36,12 +36,15 @@
 
 .nav-socials {
   display: flex;
-  gap: 1rem;
+  align-items: center;
+  gap: 0.9rem;
 }
 
 .nav-socials a {
   color: var(--text-primary);
   opacity: 0.7;
+  display: inline-flex;
+  align-items: center;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -51,6 +54,14 @@
 }
 
 @media (max-width: 768px) {
+  .navbar {
+    padding: 0.6rem 1.2rem;
+  }
+
+  .nav-brand {
+    font-size: 1.15rem;
+  }
+
   .nav-links {
     display: none;
   }
